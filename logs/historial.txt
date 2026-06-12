@@ -1,0 +1,24 @@
+[12/06/2026 11:41:09] 🔴 Error en procesar_excel: (-2147352567, 'Exception occurred.', (0, 'Microsoft Excel', 'PasteSpecial method of Range class failed', 'xlmain11.chm', 0, -2146827284), None)
+[12/06/2026 11:44:33] ==================================================
+[12/06/2026 11:44:33] Iniciando tarea
+[12/06/2026 11:44:33] Dia habil anterior : 11 de Junio 2026
+[12/06/2026 11:44:33] Ruta origen        : T:\OFFICE\Sandra\Analisis de Scrap 2026\JUNIO 2026\Scrap Analisis 11 de Junio 2026.xlsx
+[12/06/2026 11:44:43] Valores pegados: 4773 filas desde A4
+[12/06/2026 11:44:43] Formulas _LP_ escritas en columna AH
+[12/06/2026 11:44:43] Recalculo completado
+[12/06/2026 11:44:44] Archivo guardado
+[12/06/2026 11:44:50] Correo de exito enviado a uriel.alanis@conmet.com.mx
+[12/06/2026 11:44:50] Tarea completada sin errores
+[12/06/2026 11:44:50] ==================================================
+[12/06/2026 11:44:50] Agente corriendo... proxima ejecucion: 2026-06-12 13:00:00
+[12/06/2026 13:00:20] ==================================================
+[12/06/2026 13:00:20] Iniciando tarea
+[12/06/2026 13:00:20] Dia habil anterior : 11 de Junio 2026
+[12/06/2026 13:00:20] Ruta origen        : T:\OFFICE\Sandra\Analisis de Scrap 2026\JUNIO 2026\Scrap Analisis 11 de Junio 2026.xlsx
+[12/06/2026 13:00:31] Valores pegados: 4773 filas desde A4
+[12/06/2026 13:00:31] Formulas _LP_ escritas en columna AH
+[12/06/2026 13:00:32] Recalculo completado
+[12/06/2026 13:00:32] Archivo guardado
+[12/06/2026 13:01:38] Correo de exito enviado a uriel.alanis@conmet.com.mx
+[12/06/2026 13:01:38] Tarea completada sin errores
+[12/06/2026 13:01:38] ==================================================
